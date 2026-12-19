@@ -11,8 +11,7 @@ import os
 load_dotenv()
 
 
-#from gtts import gTTS
-# from openai import OpenAI
+
 recognizer = sr.Recognizer()
 recognizer.operation_timeout = 10
 engine = pyttsx3.init()
@@ -25,10 +24,7 @@ def speak(text):
     engine.runAndWait()
 
 
-# def speak(texts):
-#     print("Kevin:", texts)
-#     tts = gTTS(texts)
-#     tts.save("temp.mp3")
+
 chat_history=[{"role": "system", "content": "You are Kevin, a friendly and intelligentai voice  assistant. give clear "
 "and concise answers. You can understand context"}]
 def ai_process(command):
