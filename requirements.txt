@@ -1,0 +1,6 @@
+speech recognition 
+pyttsx3
+requests
+python-dotenv
+PyAudio
+from google import google-genai 
