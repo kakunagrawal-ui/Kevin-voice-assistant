@@ -3,4 +3,4 @@ pyttsx3
 requests
 python-dotenv
 PyAudio
-from google import google-genai 
+from google import google-genai
